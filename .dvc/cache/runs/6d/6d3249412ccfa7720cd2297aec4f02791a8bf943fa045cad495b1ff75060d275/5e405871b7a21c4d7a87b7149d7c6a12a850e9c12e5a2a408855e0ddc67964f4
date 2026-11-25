@@ -1,0 +1,19 @@
+cmd: python src/preprocess.py
+deps:
+- path: data/raw/data.csv
+  hash: md5
+  md5: 739f3c9177b13d1c15aa060046cfb023
+  size: 23872
+- path: src/preprocess.py
+  hash: md5
+  md5: b6ab061c5c08f4fe423a89e4d59c00de
+  size: 466
+params:
+  params.yaml:
+    preprocess.input: data/raw/data.csv
+    preprocess.output: data/processed/data.csv
+outs:
+- path: data/processed/data.csv
+  hash: md5
+  md5: 40c8685fe8743b4b196f3dd1a6fe50c6
+  size: 23192

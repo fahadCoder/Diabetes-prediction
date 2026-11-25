@@ -1,0 +1,22 @@
+cmd: python src/train.py
+deps:
+- path: data/raw/data.csv
+  hash: md5
+  md5: 739f3c9177b13d1c15aa060046cfb023
+  size: 23872
+- path: src/train.py
+  hash: md5
+  md5: 33aed6b290ab435498155f129e5fd755
+  size: 3620
+params:
+  params.yaml:
+    train.data: data/raw/data.csv
+    train.max_depth: 5
+    train.model: models/model.pkl
+    train.n_estimators: 100
+    train.random_state: 42
+outs:
+- path: models/model.pkl
+  hash: md5
+  md5: ff042dd886dc75f2bceec3fdcc7ed2b5
+  size: 837062
